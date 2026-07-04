@@ -4,7 +4,7 @@
 
 ![GIF1](https://github.com/user-attachments/assets/1ded6b32-aa0d-45b0-a7ae-14b791a49c1b)
 
-[▶ 詳細な映像をVimeoで見る](https://vimeo.com/1164276546)
+[▶ 音声付きの詳細な映像をVimeoで見る](https://vimeo.com/1164276546)
 
 ## 概要
 
